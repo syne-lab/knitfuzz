@@ -1,0 +1,319 @@
+{
+    "root": [
+        "socket",
+        "socketpair", 
+        "epoll_create",
+        "epoll_create1",
+        "mmap"
+    ],
+    "socket": [
+        "bind",
+        "connect",
+        "fcntl",
+        "getsockopt",
+        "recvfrom",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "setsockopt",
+        "shutdown",
+        "epoll_create",
+        "epoll_create1",
+        "ioctl",
+        "mmap",
+        "close"
+    ],
+    "connect": [
+        "getpeername",
+        "poll",
+        "ppoll",
+        "recvmsg",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "select",
+        "recvfrom",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "splice",
+        "vmsplice",
+        "ioctl",
+        "mmap",
+        "close"
+    ],
+    "accept": [
+        "getpeername",
+        "poll",
+        "ppoll",
+        "recvmsg",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "recvfrom",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "splice",
+        "vmsplice",
+        "ioctl",
+        "mmap",
+        "close"
+    ],
+    "accept4": [
+        "getpeername",
+        "recvmsg",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "recvfrom",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "splice",
+        "vmsplice",
+        "ioctl",
+        "mmap",
+        "close"
+    ],
+    "bind": [
+        "getsockname",
+        "listen",
+        "connect",
+        "poll",
+        "ppoll",
+        "recvfrom",
+        "recvmmsg",
+        "recvmsg",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "fcntl",
+        "getsockopt",
+        "setsockopt",
+        "ioctl",
+        "mmap"
+    ],
+    "listen": [
+        "accept",
+        "accept4",
+        "poll",
+        "ppoll",
+        "select",
+        "epoll_create",
+        "epoll_create1",
+        "epoll_ctl"
+    ],
+    "sendto": [
+        "recvfrom",
+        "recvmsg",
+        "poll",
+        "ppoll",
+        "select",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "ioctl",
+        "mmap"
+    ],
+    "recvfrom": [
+        "sendto",
+        "sendmsg",
+        "poll",
+        "ppoll",
+        "select",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "ioctl",
+        "mmap"
+    ],
+    "sendmsg": [
+        "recvmsg",
+        "recvfrom",
+        "poll",
+        "ppoll",
+        "select",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "splice",
+        "vmsplice",
+        "ioctl",
+        "mmap"
+    ],
+    "recvmsg": [
+        "sendmsg",
+        "sendto",
+        "poll",
+        "ppoll",
+        "select",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "splice",
+        "vmsplice",
+        "ioctl",
+        "mmap"
+    ],
+    "shutdown": [
+        "getsockopt",
+        "setsockopt",
+        "getsockname",
+        "getpeername"
+    ],
+    "getsockname": [
+        "getsockopt",
+        "setsockopt"
+    ],
+    "getpeername": [
+        "getsockopt",
+        "setsockopt"
+    ],
+    "socketpair": [
+        "sendmsg",
+        "recvmsg",
+        "sendto",
+        "recvfrom",
+        "poll",
+        "ppoll",
+        "select",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "fcntl",
+        "splice",
+        "vmsplice",
+        "ioctl",
+        "mmap",
+        "close"
+    ],
+    "setsockopt": [
+        "getsockopt",
+        "bind",
+        "listen",
+        "connect"
+    ],
+    "getsockopt": [
+        "setsockopt"
+    ],
+    "epoll_create": [
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "close"
+    ],
+    "epoll_create1": [
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "close"
+    ],
+    "epoll_ctl": [
+        "epoll_wait",
+        "epoll_pwait"
+    ],
+    "epoll_wait": [
+        "accept",
+        "accept4",
+        "recvmsg",
+        "sendmsg",
+        "recvfrom",
+        "sendto",
+        "epoll_ctl"
+    ],
+    "epoll_pwait": [
+        "accept",
+        "accept4",
+        "recvmsg",
+        "sendmsg",
+        "recvfrom",
+        "sendto",
+        "epoll_ctl"
+    ],
+    "recvmmsg": [
+        "sendmmsg",
+        "sendmsg",
+        "poll",
+        "ppoll",
+        "select",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "ioctl",
+        "mmap"
+    ],
+    "sendmmsg": [
+        "recvmmsg",
+        "recvmsg",
+        "poll",
+        "ppoll",
+        "select",
+        "shutdown",
+        "getsockopt",
+        "setsockopt",
+        "ioctl",
+        "mmap"
+    ],
+    "poll": [
+        "accept",
+        "accept4",
+        "recvmsg",
+        "sendmsg",
+        "recvfrom",
+        "sendto",
+        "recvmmsg",
+        "sendmmsg"
+    ],
+    "select": [
+        "accept",
+        "accept4",
+        "recvmsg",
+        "sendmsg",
+        "recvfrom",
+        "sendto",
+        "recvmmsg",
+        "sendmmsg"
+    ],
+    "ppoll": [
+        "accept",
+        "accept4",
+        "recvmsg",
+        "sendmsg",
+        "recvfrom",
+        "sendto",
+        "recvmmsg",
+        "sendmmsg"
+    ],
+    "fcntl": [
+        "epoll_create",
+        "epoll_create1",
+        "listen",
+        "connect",
+        "ioctl"
+    ],
+    "splice": [
+        "vmsplice",
+        "poll",
+        "ppoll",
+        "select",
+        "ioctl"
+    ],
+    "vmsplice": [
+        "splice",
+        "poll",
+        "ppoll",
+        "select",
+        "ioctl"
+    ],
+    "ioctl": [
+        "getsockopt",
+        "setsockopt",
+        "fcntl",
+        "mmap"
+    ],
+    "mmap": [
+        "ioctl"
+    ],
+    "close": []
+}

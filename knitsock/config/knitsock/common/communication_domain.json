@@ -1,0 +1,188 @@
+[
+  {
+    "domain": "AF_UNIX",
+    "description": "AF_LOCAL Local communication. For further information, see unix(7).",
+    "enabled": true,
+    "peer": true
+  },
+  {
+    "domain": "AF_INET",
+    "description": "IPv4 Internet protocols. For further information, see ip(7).",
+    "enabled": true,
+    "peer": false
+  },
+  {
+    "domain": "AF_AX25",
+    "description": "Amateur radio AX.25 protocol. For further information, see ax25(4).",
+    "enabled": false
+  },
+  {
+    "domain": "AF_APPLETALK",
+    "description": "AppleTalk For further information, see ddp(7).",
+    "enabled": false
+  },
+  {
+    "domain": "AF_NETROM",
+    "description": "AX.25 packet layer protocol. For further information, see netrom(4), The Packet Radio Protocols and Linux https://www.tldp.org/HOWTO/AX25-HOWTO/x61.html and the AX.25, NET/ROM, and ROSE network programming chapters of the Linux Amateur Radio AX.25 HOWTO https://www.tldp.org/HOWTO/AX25-HOWTO/x2107.html.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_BRIDGE",
+    "description": "Can't be used for creating sockets; mostly used for bridge links in rtnetlink(7) protocol commands.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_ATMPVC",
+    "description": "Access to raw ATM Permanent Virtual Circuits (PVCs). For further information, see the ATM on Linux HOWTO https://www.tldp.org/HOWTO/text/ATM-Linux-HOWTO.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_X25",
+    "description": "ITU-T X.25 / ISO/IEC 8208 protocol. For further information, see x25(7).",
+    "enabled": false
+  },
+  {
+    "domain": "AF_INET6",
+    "description": "IPv6 Internet protocols. For further information, see ipv6(7).",
+    "enabled": true,
+    "peer": false
+  },
+  {
+    "domain": "AF_ROSE",
+    "description": "RATS (Radio Amateur Telecommunications Society). Open Systems environment (ROSE) AX.25 packet layer protocol. For further information, see the resources listed for AF_NETROM.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_KEY",
+    "description": "Key management protocol, originally developed for usage with IPsec (since Linux 2.1.38). This has no relation to keyctl(2) and the in-kernel key storage facility. See RFC 2367 PF_KEY Key Management API, Version 2 https://tools.ietf.org/html/rfc2367 for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_NETLINK",
+    "description": "Kernel user interface device. For further information, see netlink(7).",
+    "enabled": false,
+    "peer": false
+  },
+  {
+    "domain": "AF_PACKET",
+    "description": "Low-level packet interface. For further information, see packet(7).",
+    "enabled": true,
+    "peer": false
+  },
+  {
+    "domain": "AF_ATMSVC",
+    "description": "Access to ATM Switched Virtual Circuits (SVCs). See the ATM on Linux HOWTO https://www.tldp.org/HOWTO/text/ATM-Linux-HOWTO for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_RDS",
+    "description": "Reliable Datagram Sockets (RDS) protocol (since Linux 2.6.30). RDS over RDMA has no relation to AF_SMC or AF_XDP. For further information, see rds(7), rds-rdma(7), and Documentation/networking/rds.txt in the Linux kernel source tree.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_PPPOX",
+    "description": "Generic PPP transport layer, for setting up L2 tunnels (L2TP and PPPoE). See Documentation/networking/l2tp.txt in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_LLC",
+    "description": "Logical link control (IEEE 802.2 LLC) protocol, upper part of data link layer of ISO/OSI networking protocol stack (since Linux 2.4); has no relation to AF_PACKET. See chapter 13.5.3. Logical Link Control in Understanding Linux Kernel Internals (O'Reilly Media, 2006) and IEEE Standards for Local Area Networks: Logical Link Control (The Institute of Electronics and Electronics Engineers, Inc., New York, New York, 1985) for details. See also some historical notes https://wiki.linuxfoundation.org/networking/llc regarding its development.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_IB",
+    "description": "InfiniBand native addressing (since Linux 3.11).",
+    "enabled": false
+  },
+  {
+    "domain": "AF_MPLS",
+    "description": "Multiprotocol Label Switching (since Linux 4.1); mostly used for configuring MPLS routing via netlink(7), as it doesn't expose ability to create sockets to user space.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_CAN",
+    "description": "Controller Area Network automotive bus protocol (since Linux 2.6.25). See Documentation/networking/can.rst in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_TIPC",
+    "description": "TIPC, \"cluster domain sockets\" protocol (since Linux 2.6.16). See TIPC Programmer's Guide http://tipc.io/programming.html and the protocol description http://tipc.io/protocol.html for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_BLUETOOTH",
+    "description": "Bluetooth low-level socket protocol (since Linux 3.11). See Bluetooth Management API overview https://git.kernel.org/pub/scm/bluetooth/bluez.git/tree/doc/mgmt-api.txt and An Introduction to Bluetooth Programming by Albert Huang https://people.csail.mit.edu/albert/bluez-intro/ for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_IUCV",
+    "description": "IUCV (inter-user communication vehicle) z/VM protocol for hypervisor-guest interaction (since Linux 2.6.21); has no relation to AF_VSOCK and/or AF_SMC See IUCV protocol overview https://www.ibm.com/support/knowledgecenter/en/SSB27U_6.4.0/com.ibm.zvm.v640.hcpb4/iucv.htm for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_RXRPC",
+    "description": "Rx, Andrew File System remote procedure call protocol (since Linux 2.6.22). See Documentation/networking/rxrpc.txt in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_ISDN",
+    "description": "New \"modular ISDN\" driver interface protocol (since Linux 2.6.27). See the mISDN wiki http://www.misdn.eu/wiki/Main_Page/ for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_PHONET",
+    "description": "Nokia cellular modem IPC/RPC interface (since Linux 2.6.31). See Documentation/networking/phonet.txt in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_IEEE802154",
+    "description": "IEEE 802.15.4 WPAN (wireless personal area network) raw packet protocol (since Linux 2.6.31). See Documentation/networking/ieee802154.txt in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_CAIF",
+    "description": "Ericsson's Communication CPU to Application CPU interface (CAIF) protocol (since Linux 2.6.36). See Documentation/networking/caif/Linux-CAIF.txt in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_ALG",
+    "description": "Interface to kernel crypto API (since Linux 2.6.38). See Documentation/crypto/userspace-if.rst in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_NFC",
+    "description": "Near Field Communication (NFC) protocol. See Documentation/networking/nfc.rst in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_VSOCK",
+    "description": "VMWare VSockets protocol for hypervisor-guest interaction (since Linux 3.9); has no relation to AF_IUCV and AF_SMC. For further information, see vsock(7).",
+    "enabled": false
+  },
+  {
+    "domain": "AF_KCM",
+    "description": "KCM (kernel connection multiplexer) interface (since Linux 4.6). See Documentation/networking/kcm.txt in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_QIPCRTR",
+    "description": "Qualcomm IPC router interface protocol (since Linux 4.7).",
+    "enabled": false
+  },
+  {
+    "domain": "AF_SMC",
+    "description": "SMC-R (shared memory communications over RDMA) protocol (since Linux 4.11), and SMC-D (shared memory communications, direct memory access) protocol for intra-node z/VM quest interaction (since Linux 4.19); has no relation to AF_RDS, AF_IUCV or AF_VSOCK. See RFC 7609 IBM's Shared Memory Communications over RDMA (SMC-R) Protocol https://tools.ietf.org/html/rfc7609 for details regarding SMC-R. See SMC-D Reference Information https://www-01.ibm.com/software/network/commserver/SMC-D/index.html for details regarding SMC-D.",
+    "enabled": true,
+    "peer": true
+  },
+  {
+    "domain": "AF_XDP",
+    "description": "XDP (express data path) interface (since Linux 4.18). See Documentation/networking/af_xdp.rst in the Linux kernel source tree for details.",
+    "enabled": false
+  },
+  {
+    "domain": "AF_MCTP",
+    "description": "MCTP (Management Component Transport Protocol) interface, as defined by DMTF standard DSP0236.",
+    "enabled": false
+  }
+]
