@@ -68,6 +68,8 @@ NEVER include the fuzz entrypoint function `fuzz()` and fuzz header "fuzz.h" in 
 """.lstrip(),
     },
     "fill": {
+# Requesting to 127.0.0.1 is not contradicting to our claim.
+# Dummy creates several DNAT rules: e.g. -d 127.0.0.1 -j DNAT --to-destination 10.191.98.10
         "user": """
 An fuzzing entrypoint function which is already implemented in #include "fuzz.h" is provided to fill the buffer with fuzz data.
 ```c
