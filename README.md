@@ -2,6 +2,10 @@
 
 KnitFuzz is a kernel fuzzing framework that leverages large language models (LLMs) to generate context-aware C programs as seed inputs.
 
+## Appendix
+
+Appendix of the paper is provided as `appendix.pdf`. Please download it instead of reading it on Anonymous Github, as the rendering may be distorted.
+
 ## Step
 
 1. Go to call-verifier first to build the docker image.
