@@ -1,0 +1,7 @@
+/.idea
+/.vscode/*
+!.vscode/extensions.json
+/.cache
+/build
+/cmake-build-*
+*.bc
