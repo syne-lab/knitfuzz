@@ -57,3 +57,24 @@ mechanisms:
    which apply to that software, or
 2. It will contain specific license and restriction terms at the top of every
    file.
+
+## Citation
+
+```
+@inproceedings{zhang2026knitfuzz,
+  author    = {Zhang, Siwei and Hoque, Endadul},
+  title     = {KnitFuzz: LLM-guided Kernel Fuzzing via Context-Sensitive Socket System Calls},
+  year      = {2026},
+  isbn      = {9798400725623},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  url       = {https://doi.org/10.1145/3800506.3803511},
+  doi       = {10.1145/3800506.3803511},
+  booktitle = {Proceedings of the Sixteenth ACM Conference on Data and Application Security and Privacy},
+  pages     = {321–334},
+  numpages  = {14},
+  keywords  = {kernel security, networking, fuzzing, llm},
+  location  = {Frankfurt am Main, Germany},
+  series    = {CODASPY '26}
+}
+```
